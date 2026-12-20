@@ -1,6 +1,6 @@
 # threebody-orbits: free-fall periodic orbits for masses 1, 0.8, 0.6
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25450529.svg)](https://doi.org/10.5281/zenodo.25450529)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25450528.svg)](https://doi.org/10.5281/zenodo.25450528)
 
 A catalogue of periodic orbits of the planar Newtonian three-body problem
 (G = 1) in which the three bodies start at rest, for the mass set
@@ -14,7 +14,7 @@ A catalogue of periodic orbits of the planar Newtonian three-body problem
   set as (1, 0.8, 0.6) and as (0.6, 0.8, 1); one orbit appears in both
   lists. **1,272 are not in their tables**,
   and we found no other catalogue of unequal-mass free-fall orbits.
-- **534 orbits are verified at high precision** (449 of them new):
+- **755 orbits are verified at high precision** (670 of them new):
   quad-precision Newton with variational equations (heyoka) brings the
   velocities at T/2 below 1e-22 (MPFR Newton at 160 bits for the few whose
   quad floor is higher), and an independent 192-bit MPFR integration
@@ -89,7 +89,7 @@ The output's `Tstar` must match the catalogue, with `converged: true` and
 Data (`data/`, `rest_points.png`, `stability.png`): [CC BY 4.0](data/LICENSE). Code: [Apache-2.0](LICENSE).
 Li & Liao's published initial conditions in `data/reference/` are cited, re-derived values.
 
-Please cite as: Serigne Saliou Lo, *threebody-orbits: unequal-mass free-fall periodic orbits of the three-body problem*, version 1.1 (2026-12-20), Zenodo, https://doi.org/10.5281/zenodo.25450529 (DOI of v1.1; Zenodo gives each release its own DOI); see `CITATION.cff`.
+Please cite as: Serigne Saliou Lo, *threebody-orbits: unequal-mass free-fall periodic orbits of the three-body problem*, version 1.2 (2026-12-20), Zenodo, https://doi.org/10.5281/zenodo.25450528 (this DOI covers all versions; each release also has its own, e.g. v1.1 is 10.5281/zenodo.25450529); see `CITATION.cff`.
 
 ## Author and contact
 
