@@ -28,6 +28,8 @@ A catalogue of periodic orbits of the planar Newtonian three-body problem
   orbits marked `recovered` in the JSON) has only tried part of the failed
   grid starts, so more surely remain.
 
+Context: Doron-Arad and Mossel ([arXiv:2612.22767](https://arxiv.org/abs/2612.22767), December 2026 preprint) show that predicting three-body motion in general is PSPACE-hard; this catalogue does something narrower, listing specific periodic orbits. The same sensitivity to small errors is why each orbit here is re-verified by an independent high-precision integration rather than trusted from one run.
+
 ## The setup
 
 Bodies 1 and 2 (the two masses on the longest side, heavier on the left) at
