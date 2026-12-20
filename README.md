@@ -4,15 +4,15 @@ A catalogue of periodic orbits of the planar Newtonian three-body problem
 (G = 1) in which the three bodies start at rest, for the mass set
 {1, 0.8, 0.6}, with scale-free period T\* = T·|E|^{3/2} ≤ 40.
 
-- **1,239 distinct orbits**, found by a grid search over all six copies of
+- **1,367 distinct orbits**, found by a grid search over all six copies of
   the starting-triangle space and Newton refinement in double precision
   (quad precision for orbits with near-collisions).
 - **95 orbits match** the 96 entries with T\* ≤ 40 published by Li & Liao (2019, New Astronomy 70, 22;
   [arXiv:1805.07980](https://arxiv.org/abs/1805.07980)), who list this mass
   set as (1, 0.8, 0.6) and as (0.6, 0.8, 1); one orbit appears in both
-  lists. **1,144 are not in their tables**,
+  lists. **1,272 are not in their tables**,
   and we found no other catalogue of unequal-mass free-fall orbits.
-- **307 orbits are verified at high precision** (229 of them new):
+- **534 orbits are verified at high precision** (449 of them new):
   quad-precision Newton with variational equations (heyoka) brings the
   velocities at T/2 below 1e-22 (MPFR Newton at 160 bits for the few whose
   quad floor is higher), and an independent 192-bit MPFR integration
@@ -53,6 +53,7 @@ then alphabetically first word; `data/catalogue.json` has both.
 | `scripts/check_catalogue.py` | Fast re-check of every verified orbit in double precision |
 | `core/` | Rust Taylor-series integrator (order 20) with `tb orbit/refine/scan` |
 | `rest_points.png` | Where every orbit comes to rest, by arrangement |
+| `stability.png` | Period against largest monodromy multiplier, verified orbits |
 
 ## Check it yourself
 
@@ -81,7 +82,11 @@ The output's `Tstar` must match the catalogue, with `converged: true` and
 
 ## Licence
 
-Data (`data/`, `rest_points.png`): [CC BY 4.0](data/LICENSE). Code: [Apache-2.0](LICENSE).
+Data (`data/`, `rest_points.png`, `stability.png`): [CC BY 4.0](data/LICENSE). Code: [Apache-2.0](LICENSE).
 Li & Liao's published initial conditions in `data/reference/` are cited, re-derived values.
 
-Please cite as: saliou33, *threebody-orbits: unequal-mass free-fall periodic orbits of the three-body problem* (2026-12-20).
+Please cite as: Serigne Saliou Lo, *threebody-orbits: unequal-mass free-fall periodic orbits of the three-body problem*, version 1.1 (2026-12-20); see `CITATION.cff`.
+
+## Author and contact
+
+Serigne Saliou Lo, ORCID [0009-0002-6889-5042](https://orcid.org/0009-0002-6889-5042), saliou@zaleo.dev. Corrections and cross-checks are welcome as GitHub issues or by e-mail.

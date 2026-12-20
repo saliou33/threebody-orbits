@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this catalogue or code, please cite it as below."
+title: "threebody-orbits: unequal-mass free-fall periodic orbits of the three-body problem"
+type: dataset
+authors:
+  - given-names: "Serigne Saliou"
+    family-names: "Lo"
+    orcid: "https://orcid.org/0009-0002-6889-5042"
+    email: "saliou@zaleo.dev"
+repository-code: "https://github.com/saliou33/threebody-orbits"
+license: CC-BY-4.0
+version: "1.1"
+date-released: "2026-12-20"
+keywords:
+  - three-body problem
+  - periodic orbits
+  - free fall
+  - celestial mechanics
