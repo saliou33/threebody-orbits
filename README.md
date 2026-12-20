@@ -1,5 +1,7 @@
 # threebody-orbits: free-fall periodic orbits for masses 1, 0.8, 0.6
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25450529.svg)](https://doi.org/10.5281/zenodo.25450529)
+
 A catalogue of periodic orbits of the planar Newtonian three-body problem
 (G = 1) in which the three bodies start at rest, for the mass set
 {1, 0.8, 0.6}, with scale-free period T\* = T·|E|^{3/2} ≤ 40.
@@ -85,7 +87,7 @@ The output's `Tstar` must match the catalogue, with `converged: true` and
 Data (`data/`, `rest_points.png`, `stability.png`): [CC BY 4.0](data/LICENSE). Code: [Apache-2.0](LICENSE).
 Li & Liao's published initial conditions in `data/reference/` are cited, re-derived values.
 
-Please cite as: Serigne Saliou Lo, *threebody-orbits: unequal-mass free-fall periodic orbits of the three-body problem*, version 1.1 (2026-12-20); see `CITATION.cff`.
+Please cite as: Serigne Saliou Lo, *threebody-orbits: unequal-mass free-fall periodic orbits of the three-body problem*, version 1.1 (2026-12-20), Zenodo, https://doi.org/10.5281/zenodo.25450529 (DOI of v1.1; Zenodo gives each release its own DOI); see `CITATION.cff`.
 
 ## Author and contact
 
