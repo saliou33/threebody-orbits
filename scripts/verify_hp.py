@@ -206,6 +206,7 @@ def main():
     m = [float(v) for v in sys.argv[1:4]]
     prec1 = int(os.environ.get("PREC1", "113"))  # >113: MPFR Newton for orbits whose quad floor is above 1e-22
     q = Flow(m, prec1)
+    q160 = None  # built on first need: MPFR Newton for quad-floor stalls
     hi = Flow(m, PREC2, variational=False)
     for line in sys.stdin:
         v = line.split()
@@ -221,13 +222,23 @@ def main():
                                   error=str(e)[:200])), flush=True)
             continue
         ok = res < mp.mpf(10) ** -22
+        used, bits = q, prec1
+        if not ok and prec1 == 113 and res < mp.mpf(10) ** -15:
+            # Quad rounding floor of a very unstable orbit: finish at 160 bits.
+            try:
+                q160 = q160 or Flow(m, 160)
+                x, y, tau, res, it2, hist2 = q160.newton(str(x), str(y), str(tau), max_it=4)
+                it, hist, used, bits = it + it2, hist + hist2, q160, 160
+                ok = res < mp.mpf(10) ** -22
+            except Exception:  # noqa: BLE001
+                pass
         out = dict(id=oid, m=m, x0=v[0], y0=v[1], tau0=v[2], newton_iters=it, newton_log10res=hist,
-                   converged=bool(ok), prec_bits=prec1, newton_version=2)
+                   converged=bool(ok), prec_bits=bits, newton_version=2)
         if ok:
             # Monodromy over the full period from the half-period matrix, using
             # time reversal R(q, p) = (q, -p): M = R Phi(tau)^-1 R Phi(tau).
             mp.mp.prec = 113
-            phi = q.last_phi
+            phi = used.last_phi
             R = mp.diag([1] * 6 + [-1] * 6)
             M = R * mp.inverse(phi) * R * phi
             ev, mods = stability(M)
