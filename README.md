@@ -14,12 +14,12 @@ A catalogue of periodic orbits of the planar Newtonian three-body problem
   set as (1, 0.8, 0.6) and as (0.6, 0.8, 1); one orbit appears in both
   lists. **1,272 are not in their tables**,
   and we found no other catalogue of unequal-mass free-fall orbits.
-- **899 orbits are verified at high precision** (811 of them new):
+- **All 1,367 orbits are verified at high precision** (1,272 of them new):
   quad-precision Newton with variational equations (heyoka) brings the
   velocities at T/2 below 1e-22 (MPFR Newton at 160 bits for the few whose
   quad floor is higher), and an independent 192-bit MPFR integration
-  from those initial conditions confirms the stop at T/2. The rest are
-  labelled `candidate` (double precision: velocities < 1e-7 at T/2).
+  from those initial conditions confirms the stop at T/2 (velocities below
+  1e-21).
 - **Stability:** none of the verified orbits is linearly stable.
 - **Not complete:** of the 96 Li & Liao orbits with T\* ≤ 40 our grid
   found 77, the quad-precision finder 18 more, and one (F67) only from their
@@ -89,7 +89,7 @@ The output's `Tstar` must match the catalogue, with `converged: true` and
 Data (`data/`, `rest_points.png`, `stability.png`): [CC BY 4.0](data/LICENSE). Code: [Apache-2.0](LICENSE).
 Li & Liao's published initial conditions in `data/reference/` are cited, re-derived values.
 
-Please cite as: Serigne Saliou Lo, *threebody-orbits: unequal-mass free-fall periodic orbits of the three-body problem*, version 1.3 (2026-12-20), Zenodo, https://doi.org/10.5281/zenodo.25450528 (this DOI covers all versions; each release also has its own, e.g. v1.1 is 10.5281/zenodo.25450529); see `CITATION.cff`.
+Please cite as: Serigne Saliou Lo, *threebody-orbits: unequal-mass free-fall periodic orbits of the three-body problem*, version 1.4 (2026-12-23), Zenodo, https://doi.org/10.5281/zenodo.25450528 (this DOI covers all versions; each release also has its own, e.g. v1.1 is 10.5281/zenodo.25450529); see `CITATION.cff`.
 
 ## Author and contact
 
