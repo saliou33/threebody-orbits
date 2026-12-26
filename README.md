@@ -71,7 +71,7 @@ python scripts/check_catalogue.py
 High precision (Python 3.12, Linux; ~1 minute per orbit):
 
 ```bash
-pip install heyoka numpy mpmath
+pip install -r requirements-lock.txt    # the exact versions; or: pip install heyoka numpy mpmath
 python - <<'PY' > one.txt
 import csv
 r = next(row for row in csv.DictReader(open("data/catalogue.csv")) if row["status"] == "verified")
