@@ -84,6 +84,11 @@ echo "$x $y $tau" | python scripts/verify_hp.py $ml $mr $ma
 The output's `Tstar` must match the catalogue, with `converged: true` and
 `v_half_scaled_mp` below 1e-20.
 
+## How this was made
+
+Serigne Saliou Lo directed the work and is responsible for the results. The searches, programs and text were made
+with AI assistance (Claude, Anthropic). Every orbit was checked by a separate high-precision integration. This release has not been peer-reviewed.
+
 ## Licence
 
 Data (`data/`, `rest_points.png`, `stability.png`): [CC BY 4.0](data/LICENSE). Code: [Apache-2.0](LICENSE).
